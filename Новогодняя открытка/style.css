@@ -1,0 +1,28 @@
+body{
+    background: url(./ff43532a360f1f7900303de07150c134.jpg) no-repeat center/cover;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card {
+    background:url(./2ea03c779a9311ee81bace23f837b838_1.png) no-repeat center/cover;
+    width: 400px;
+    height: 300px;
+    border-radius: 15px;
+    box-shadow: 10px 8px 10px;
+    color: white;
+    position: relative;
+}
+
+.card-content {
+    background-color: rgba(255, 34, 34, 0.313);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
